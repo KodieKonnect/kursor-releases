@@ -3,12 +3,12 @@
   <channel>
     <title>Kursor</title>
     <item>
-      <title>Version 0.16.0</title>
-      <pubDate>Thu, 03 Dec 2026 20:08:08 -0600</pubDate>
-      <sparkle:version>409</sparkle:version>
-      <sparkle:shortVersionString>0.16.0</sparkle:shortVersionString>
+      <title>Version 0.17.0</title>
+      <pubDate>Fri, 04 Dec 2026 14:30:25 -0600</pubDate>
+      <sparkle:version>432</sparkle:version>
+      <sparkle:shortVersionString>0.17.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/KodieKonnect/kursor-releases/releases/download/v0.16.0/Kursor-0.16.0.dmg" type="application/octet-stream" sparkle:edSignature="lZGR1f2KOE0iWZdEKLzUcy6D40HrH+vN0bSlffAxyvMM65kPD6VJo7dBIOEKpfe35MwVE7cFVfFJZvkj+m/1CQ==" length="16737404" />
+      <enclosure url="https://github.com/KodieKonnect/kursor-releases/releases/download/v0.17.0/Kursor-0.17.0.dmg" type="application/octet-stream" sparkle:edSignature="bIuluyJnSzLO+09ptaDBwDCIIkLQnQkXQ6eIqQc53F7ZsWX7mE3/g6mOFxi+0TNQKv78HUq3HnQwRoGPvfRtAg==" length="20534145" />
     </item>
   </channel>
 </rss>
